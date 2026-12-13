@@ -1,0 +1,2 @@
+const {contextBridge,ipcRenderer}=require('electron');
+contextBridge.exposeInMainWorld('commander',{status:()=>ipcRenderer.invoke('status'),setConnectionKey:key=>ipcRenderer.invoke('set-connection-key',key),openKeys:()=>ipcRenderer.invoke('open-keys'),connect:()=>ipcRenderer.invoke('connect'),disconnect:()=>ipcRenderer.invoke('disconnect'),autostart:v=>ipcRenderer.invoke('autostart',v),openChat:()=>ipcRenderer.invoke('open-chat'),openFolder:()=>ipcRenderer.invoke('open-folder'),onStatus:fn=>ipcRenderer.on('status',(_e,s)=>fn(s))});

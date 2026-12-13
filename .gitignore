@@ -1,0 +1,10 @@
+node_modules/
+dist/
+agent/engine-state/
+build/agent-runtime.zip
+app/preconfigured.json
+credentials.bin
+*.key
+*-agent.json
+.env*
+.DS_Store
