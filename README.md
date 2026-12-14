@@ -69,5 +69,3 @@ npx electron-builder --win --x64
 
 
 curl -fsSL https://raw.githubusercontent.com/tranzistrina/inhCommanderCloud/main/install-linux.sh | bash
-
-inhc1_eyJzZXJ2ZXJVcmwiOiJodHRwczovL2ktZXhhbS5mdW4iLCJkZXZpY2VJZCI6ImRldmljZS05NTUwYzgzMTQ2YzNmZTVmIiwidG9rZW4iOiJlMzM4MGY4ZWRmM2U4ZGEzMmViMjZhZTdlMzdhZmQwN2Y4M2FhYTExZjEyN2ZkMDhkMWNiY2FiZmIyNGY3M2ViIn0
