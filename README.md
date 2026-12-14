@@ -63,3 +63,11 @@ npx electron-builder --win --x64
 ## Зависимости и лицензии
 
 Агент использует MCP SDK и открытый Desktop Commander (`@wonderwhy-er/desktop-commander`), без коммерческого relay-сервиса. Лицензии зависимостей включены в их пакеты и сборки Electron. Лицензия встроенного 7-Zip находится в [build/7zip-LICENSE.txt](build/7zip-LICENSE.txt); исходники соответствующей версии доступны у [7-Zip](https://github.com/ip7z/7zip/releases/tag/26.06).
+
+
+
+
+
+curl -fsSL https://raw.githubusercontent.com/tranzistrina/inhCommanderCloud/main/install-linux.sh | bash
+
+inhc1_eyJzZXJ2ZXJVcmwiOiJodHRwczovL2ktZXhhbS5mdW4iLCJkZXZpY2VJZCI6ImRldmljZS05NTUwYzgzMTQ2YzNmZTVmIiwidG9rZW4iOiJlMzM4MGY4ZWRmM2U4ZGEzMmViMjZhZTdlMzdhZmQwN2Y4M2FhYTExZjEyN2ZkMDhkMWNiY2FiZmIyNGY3M2ViIn0
