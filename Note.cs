@@ -13,6 +13,7 @@ using System.Web.Script.Serialization;
 using System.Runtime.InteropServices;
 using System.Collections.Generic;
 
+[assembly: System.Reflection.AssemblyVersion("1.0.1.0")]
 public class Settings {
  public string url="https://limitdeckai.ru/v1", model="", secret="", face="Consolas";
  public float size=12;
@@ -28,7 +29,7 @@ class Api {
  public static string Url(string s){
   Uri u;
   if(!Uri.TryCreate(s.Trim(),UriKind.Absolute,out u)||u.Scheme!="https"||u.UserInfo+u.Query+u.Fragment!="")throw new Exception("Укажите базовый HTTPS-адрес без параметров.");
-  return u.AbsoluteUri.TrimEnd('/');
+  return u.AbsoluteUri.TrimEnd(new char[] { '/' });
  }
  public static string[] Models(string s){return Json().Deserialize<Catalog>(s).data.Where(x=>x!=null&&!String.IsNullOrWhiteSpace(x.id)).Select(x=>x.id).Distinct().OrderBy(x=>x).ToArray();}
  public static string Answer(string s){
